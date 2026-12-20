@@ -4,7 +4,7 @@
 
 [![Verification](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/workflows/verify.yml)
 
-I separate four questions that are easy to conflate during legacy server modernization: whether the build artifacts match their manifest, whether executable and symbol observations satisfy a local policy, whether two database contexts agree, and whether a procedure's metadata matches its expected contract. These independent programs illustrate those gates with synthetic inputs.
+I use four independent checks to distinguish build integrity from runtime readiness: artifact inventory, executable and symbol metadata, database identity and state, and SQL procedure contracts. The examples below demonstrate those checks with synthetic inputs.
 
 | Demonstration | What I verify |
 | --- | --- |
@@ -23,4 +23,6 @@ Use Python 3.10+ and its standard-library SQLite module. No package installation
 python -m unittest discover -s src -p '*.py' -v
 ```
 
-The samples do not start a service, attempt login or modify a database. The historical server build milestone and its inactive runtime-preparation checkpoint are documented separately.
+## Verification
+
+All 16 fixtures passed in each of four [Windows and Linux CI jobs](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/runs/50604335500) across Python 3.10 and 3.13. The checks use synthetic metadata and SQLite; they do not inspect production executables or connect to a live SQL Server. The [WIZZARD4S case study](https://github.com/KamilChmi/KamilChmi/blob/main/projects/wizzard4s/README.md) records the separate build and runtime milestones.
