@@ -1,5 +1,9 @@
 # WIZZARD Server Infrastructure
 
+**WIZZARD Interactive** · Python and SQL systems engineering
+
+[![Verification](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/workflows/verify.yml)
+
 I separate four questions that are easy to conflate during legacy server modernization: whether the build artifacts match their manifest, whether executable and symbol observations satisfy a local policy, whether two database contexts agree, and whether a procedure's metadata matches its expected contract. These independent programs illustrate those gates with synthetic inputs.
 
 | Demonstration | What I verify |
@@ -11,7 +15,7 @@ I separate four questions that are easy to conflate during legacy server moderni
 
 [Architecture and limits](docs/architecture.md) · [Verification](docs/verification.md) · [Provenance](docs/provenance.md) · [WIZZARD4S case study](https://github.com/KamilChmi/KamilChmi/blob/main/projects/wizzard4s/README.md)
 
-## Reproduce
+## Quick Start
 
 Use Python 3.10+ and its standard-library SQLite module. No package installation, credentials, network access, server, proprietary files or private configuration are needed.
 
