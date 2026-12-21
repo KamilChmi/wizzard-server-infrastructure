@@ -26,3 +26,7 @@ python -m unittest discover -s src -p '*.py' -v
 ## Verification
 
 All 16 fixtures passed in each of four [Windows and Linux CI jobs](https://github.com/KamilChmi/wizzard-server-infrastructure/actions/runs/50604335500) across Python 3.10 and 3.13. The checks use synthetic metadata and SQLite; they do not inspect production executables or connect to a live SQL Server. The [WIZZARD4S case study](https://github.com/KamilChmi/KamilChmi/blob/main/projects/wizzard4s/README.md) records the separate build and runtime milestones.
+
+### Join the conversation
+
+Follow WIZZARD4S engineering updates and discuss the systems behind the games in the [official WIZZARD Interactive Discord](https://discord.gg/K6xVHGqWfK).
