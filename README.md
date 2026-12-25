@@ -15,6 +15,10 @@ I use four independent checks to distinguish build integrity from runtime readin
 
 [Architecture and limits](docs/architecture.md) · [Verification](docs/verification.md) · [Provenance](docs/provenance.md) · [WIZZARD4S case study](https://github.com/KamilChmi/KamilChmi/blob/main/projects/wizzard4s/README.md)
 
+## WIZZARD4S development milestone — December 25, 2026
+
+My private Windows development reports record **7/7 running services** after HF35 deployment and **167/181 SQL requirements (92.3%)**, up from 76/181. I improved transactional character persistence, packet validation and deployment rollback. Online gameplay remains blocked. These are separate project results, not results of the 16 synthetic fixtures in this repository.
+
 ## Quick Start
 
 Use Python 3.10+ and its standard-library SQLite module. No package installation, credentials, network access, server, proprietary files or private configuration are needed.
